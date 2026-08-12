@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Recording must survive a pocketed phone, so CoreLocation needs the
+	     background mode. This cannot live in a build setting: Xcode has no
+	     INFOPLIST_KEY_UIBackgroundModes, so setting one is silently dropped and
+	     `allowsBackgroundLocationUpdates = true` then raises at runtime.
+	     Every other key stays generated (GENERATE_INFOPLIST_FILE merges into this). -->
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>location</string>
+	</array>
+</dict>
+</plist>

@@ -1,0 +1,21 @@
+.DS_Store
+.venv/
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+
+# 원본 공간정보 파일. 용량이 커서 커밋하지 않습니다 —
+# 출처와 받는 법은 data/seoul/README.md 참고.
+data/**/*.zip
+data/**/*.pbf
+data/**/*.shp
+data/**/*.dbf
+data/**/*.sbn
+data/**/*.sbx
+data/**/*.shx
+
+# 재생성 가능한 중간 산출물 (Tools/*.py 를 다시 돌리면 나옵니다)
+data/cache/
